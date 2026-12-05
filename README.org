@@ -1,7 +1,11 @@
+#+OPTIONS: ^:nil
+
 log_syntax: structured log statements, level checked before any argument is evaluated.
 
 Architectures: x86_64, arm64.
 
-  make check
+#+begin_src sh
+make check
+#+end_src
 
 MIT, see LICENSE.
