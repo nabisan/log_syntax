@@ -1,0 +1,9 @@
+log_syntax: structured log statements, level checked before any argument is evaluated.
+
+Architectures: x86_64, arm64.
+
+  info!(log, "fill", qty, px = order.px, venue = "IEX");
+
+  make check
+
+MIT, see LICENSE.
