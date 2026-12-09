@@ -1,6 +1,8 @@
 #+OPTIONS: ^:nil
 
-log_syntax: structured log statements, level checked before any argument is evaluated.
+log_syntax: Structured log statements.
+
+The level is checked before any argument is evaluated.
 
 Architectures: x86_64, arm64.
 
